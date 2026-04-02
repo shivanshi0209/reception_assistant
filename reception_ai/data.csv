@@ -1,0 +1,117 @@
+keyword,answer,priority
+hello,Hello! How can I assist you today?,1
+hello,Hi! Welcome to our hospital.,2
+hello,Namaste! How may I help you?,1
+hi,Hello! How can I assist you today?,1
+hi,Hi! Welcome to our hospital.,1
+hi,Namaste! How may I help you?,1
+namaste,Hello! How can I assist you today?,1
+namaste,Hi! Welcome to our hospital.,1
+namaste,Namaste! How may I help you?,1
+good morning,Hello! How can I assist you today?,1
+good morning,Hi! Welcome to our hospital.,1
+good morning,Namaste! How may I help you?,1
+good evening,Hello! How can I assist you today?,1
+good evening,Hi! Welcome to our hospital.,5
+good evening,Namaste! How may I help you?,1
+hey,Hello! How can I assist you today?,2
+hey,Hi! Welcome to our hospital.,1
+hey,Namaste! How may I help you?,1
+thank you,You're welcome! Take care.,1
+thank you,Have a nice day!,1
+thank you,Stay healthy!,1
+thanks,You're welcome! Take care.,1
+thanks,Have a nice day!,1
+thanks,Stay healthy!,1
+bye,You're welcome! Take care.,1
+bye,Have a nice day!,1
+bye,Stay healthy!,1
+goodbye,You're welcome! Take care.,1
+goodbye,Have a nice day!,1
+goodbye,Stay healthy!,1
+emergency|urgent|help,Emergency ward is available 24/7,5
+appointment|doctor|book,Book appointment at reception,3
+opd|timing,OPD timing is 9 AM to 5 PM,3
+doctor|available,Doctors are available 24/7,3
+fee|charges,Consultation fee is 500,2
+pharmacy|medicine,Pharmacy is near entrance,2
+ambulance,Ambulance available 24/7,5
+billing,Billing counter first floor,2
+lab|test,Lab is second floor,2
+icu,ICU is third floor,4
+ambulance avaliability,Ambulance available 24/7,5
+emergency|urgent|help,Emergency ward is near to reception,4
+emergency |location,Emergency ward is near to reception,5
+heart doctor timing,he/she will treats after 10am,3
+cardiologist | name,check the name in description list near reception,3
+skin doctor,treatment available 09 am to 05pm,3
+eye doctor,treatment available 09 am to 03pm,3
+lab timing,Available 24/7,3
+ambulance contact,ambulace contact no. 9870452366,2
+pharmacy|medicine timing,24/7 available,2
+icu charge per day,per day charge for icu is 1000,1
+bone doctor,Available 24/7,3
+orthopedist timing,Available 24/7,3
+hello,Hello! How can I assist you today?,1
+hello,Hi! Welcome to our hospital.,1
+hello,Namaste! How may I help you?,1
+hi,Hello! How can I assist you today?,1
+hi,Hi! Welcome to our hospital.,2
+hi,Namaste! How may I help you?,3
+namaste,Hello! How can I assist you today?,1
+namaste,Hi! Welcome to our hospital.,1
+namaste,Namaste! How may I help you?,1
+good morning,Hello! How can I assist you today?,1
+good morning,Hi! Welcome to our hospital.,1
+good morning,Namaste! How may I help you?,1
+good evening,Hello! How can I assist you today?,1
+good evening,Hi! Welcome to our hospital.,1
+good evening,Namaste! How may I help you?,3
+hey,Hello! How can I assist you today?,1
+hey,Hi! Welcome to our hospital.,5
+hey,Namaste! How may I help you?,1
+thank you,You're welcome! Take care.,2
+thank you,Have a nice day!,1
+thank you,Stay healthy!,1
+thanks,You're welcome! Take care.,1
+thanks,Have a nice day!,1
+thanks,Stay healthy!,1
+bye,You're welcome! Take care.,1
+bye,Have a nice day!,1
+bye,Stay healthy!,1
+goodbye,You're welcome! Take care.,1
+goodbye,Have a nice day!,1
+goodbye,Stay healthy!,1
+emergency|urgent|help,Emergency ward is available 24/7,1
+appointment|doctor|book,Book appointment at reception mob no: 7983035023  available 24*7,3
+opd|timing,OPD timing is 9 AM to 6 PM,1
+doctor|available,Doctors are available 24/7,5
+fee|charges,Consultation fee is 501,4
+pharmacy|medicine,Pharmacy is near entrance,3
+ambulance,Ambulance available 24/7,3
+billing,Billing counter first floor,2
+lab|test,Lab is second floor,2
+icu,ICU is third floor,4
+ambulance avaliability,Ambulance available 24/7,2
+emergency|urgent|help,Emergency ward is near to reception,2
+emergency location,Emergency ward is near to reception,5
+heart doctor timing,he/she will treats after 11am,5
+cardiologist,check the name in description list near reception,4
+skin doctor,treatment available 09 am to 01pm,5
+eye doctor,treatment available 09 am to 01pm,3
+lab timing,Available 24/7,3
+ambulance contact,ambulace contact no. 9870452367,3
+pharmacy|medicine timing,24/8 available,3
+icu charge per day,per day charge for icu is 1001,3
+bone doctor,Available 24/7,2
+orthopedist timing,Available 24/7,2
+hello,Hello! How can I assist you today?,1
+hello,Hi! Welcome to our hospital.,3
+hello,Namaste! How may I help you?,3
+hi,Hello! How can I assist you today?,1
+hi,Hi! Welcome to our hospital.,1
+hi,Namaste! How may I help you?,1
+namaste,Hello! How can I assist you today?,1
+namaste,Hi! Welcome to our hospital.,2
+icu charge per day,per day charge for icu is 1001,5
+icu per day charge,per day charge for icu is 1000,5

@@ -1,0 +1,584 @@
+{
+  "data": [
+    {
+      "keyword": "hello",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hello",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "2"
+    },
+    {
+      "keyword": "hello",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hi",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hi",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "1"
+    },
+    {
+      "keyword": "hi",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "namaste",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "namaste",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "1"
+    },
+    {
+      "keyword": "namaste",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "good morning",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "good morning",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "1"
+    },
+    {
+      "keyword": "good morning",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "good evening",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "good evening",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "5"
+    },
+    {
+      "keyword": "good evening",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hey",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "2"
+    },
+    {
+      "keyword": "hey",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "1"
+    },
+    {
+      "keyword": "hey",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "thank you",
+      "answer": "You're welcome! Take care.",
+      "priority": "1"
+    },
+    {
+      "keyword": "thank you",
+      "answer": "Have a nice day!",
+      "priority": "1"
+    },
+    {
+      "keyword": "thank you",
+      "answer": "Stay healthy!",
+      "priority": "1"
+    },
+    {
+      "keyword": "thanks",
+      "answer": "You're welcome! Take care.",
+      "priority": "1"
+    },
+    {
+      "keyword": "thanks",
+      "answer": "Have a nice day!",
+      "priority": "1"
+    },
+    {
+      "keyword": "thanks",
+      "answer": "Stay healthy!",
+      "priority": "1"
+    },
+    {
+      "keyword": "bye",
+      "answer": "You're welcome! Take care.",
+      "priority": "1"
+    },
+    {
+      "keyword": "bye",
+      "answer": "Have a nice day!",
+      "priority": "1"
+    },
+    {
+      "keyword": "bye",
+      "answer": "Stay healthy!",
+      "priority": "1"
+    },
+    {
+      "keyword": "goodbye",
+      "answer": "You're welcome! Take care.",
+      "priority": "1"
+    },
+    {
+      "keyword": "goodbye",
+      "answer": "Have a nice day!",
+      "priority": "1"
+    },
+    {
+      "keyword": "goodbye",
+      "answer": "Stay healthy!",
+      "priority": "1"
+    },
+    {
+      "keyword": "emergency|urgent|help",
+      "answer": "Emergency ward is available 24/7",
+      "priority": "5"
+    },
+    {
+      "keyword": "appointment|doctor|book",
+      "answer": "Book appointment at reception",
+      "priority": "3"
+    },
+    {
+      "keyword": "opd|timing",
+      "answer": "OPD timing is 9 AM to 5 PM",
+      "priority": "3"
+    },
+    {
+      "keyword": "doctor|available",
+      "answer": "Doctors are available 24/7",
+      "priority": "3"
+    },
+    {
+      "keyword": "fee|charges",
+      "answer": "Consultation fee is 500",
+      "priority": "2"
+    },
+    {
+      "keyword": "pharmacy|medicine",
+      "answer": "Pharmacy is near entrance",
+      "priority": "2"
+    },
+    {
+      "keyword": "ambulance",
+      "answer": "Ambulance available 24/7",
+      "priority": "5"
+    },
+    {
+      "keyword": "billing",
+      "answer": "Billing counter first floor",
+      "priority": "2"
+    },
+    {
+      "keyword": "lab|test",
+      "answer": "Lab is second floor",
+      "priority": "2"
+    },
+    {
+      "keyword": "icu",
+      "answer": "ICU is third floor",
+      "priority": "4"
+    },
+    {
+      "keyword": "ambulance avaliability",
+      "answer": "Ambulance available 24/7",
+      "priority": "5"
+    },
+    {
+      "keyword": "emergency|urgent|help",
+      "answer": "Emergency ward is near to reception",
+      "priority": "4"
+    },
+    {
+      "keyword": "emergency |location",
+      "answer": "Emergency ward is near to reception",
+      "priority": "5"
+    },
+    {
+      "keyword": "heart doctor timing",
+      "answer": "he/she will treats after 10am",
+      "priority": "3"
+    },
+    {
+      "keyword": "cardiologist | name",
+      "answer": "check the name in description list near reception",
+      "priority": "3"
+    },
+    {
+      "keyword": "skin doctor",
+      "answer": "treatment available 09 am to 05pm",
+      "priority": "3"
+    },
+    {
+      "keyword": "eye doctor",
+      "answer": "treatment available 09 am to 03pm",
+      "priority": "3"
+    },
+    {
+      "keyword": "lab timing",
+      "answer": "Available 24/7",
+      "priority": "3"
+    },
+    {
+      "keyword": "ambulance contact",
+      "answer": "ambulace contact no. 9870452366",
+      "priority": "2"
+    },
+    {
+      "keyword": "pharmacy|medicine timing",
+      "answer": "24/7 available",
+      "priority": "2"
+    },
+    {
+      "keyword": "icu charge per day",
+      "answer": "per day charge for icu is 1000",
+      "priority": "1"
+    },
+    {
+      "keyword": "bone doctor",
+      "answer": "Available 24/7",
+      "priority": "3"
+    },
+    {
+      "keyword": "orthopedist timing",
+      "answer": "Available 24/7",
+      "priority": "3"
+    },
+    {
+      "keyword": "hello",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hello",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "1"
+    },
+    {
+      "keyword": "hello",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hi",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hi",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "2"
+    },
+    {
+      "keyword": "hi",
+      "answer": "Namaste! How may I help you?",
+      "priority": "3"
+    },
+    {
+      "keyword": "namaste",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "namaste",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "1"
+    },
+    {
+      "keyword": "namaste",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "good morning",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "good morning",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "1"
+    },
+    {
+      "keyword": "good morning",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "good evening",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "good evening",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "1"
+    },
+    {
+      "keyword": "good evening",
+      "answer": "Namaste! How may I help you?",
+      "priority": "3"
+    },
+    {
+      "keyword": "hey",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hey",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "5"
+    },
+    {
+      "keyword": "hey",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "thank you",
+      "answer": "You're welcome! Take care.",
+      "priority": "2"
+    },
+    {
+      "keyword": "thank you",
+      "answer": "Have a nice day!",
+      "priority": "1"
+    },
+    {
+      "keyword": "thank you",
+      "answer": "Stay healthy!",
+      "priority": "1"
+    },
+    {
+      "keyword": "thanks",
+      "answer": "You're welcome! Take care.",
+      "priority": "1"
+    },
+    {
+      "keyword": "thanks",
+      "answer": "Have a nice day!",
+      "priority": "1"
+    },
+    {
+      "keyword": "thanks",
+      "answer": "Stay healthy!",
+      "priority": "1"
+    },
+    {
+      "keyword": "bye",
+      "answer": "You're welcome! Take care.",
+      "priority": "1"
+    },
+    {
+      "keyword": "bye",
+      "answer": "Have a nice day!",
+      "priority": "1"
+    },
+    {
+      "keyword": "bye",
+      "answer": "Stay healthy!",
+      "priority": "1"
+    },
+    {
+      "keyword": "goodbye",
+      "answer": "You're welcome! Take care.",
+      "priority": "1"
+    },
+    {
+      "keyword": "goodbye",
+      "answer": "Have a nice day!",
+      "priority": "1"
+    },
+    {
+      "keyword": "goodbye",
+      "answer": "Stay healthy!",
+      "priority": "1"
+    },
+    {
+      "keyword": "emergency|urgent|help",
+      "answer": "Emergency ward is available 24/7",
+      "priority": "1"
+    },
+    {
+      "keyword": "appointment|doctor|book",
+      "answer": "Book appointment at reception mob no: 7983035023  available 24*7",
+      "priority": "3"
+    },
+    {
+      "keyword": "opd|timing",
+      "answer": "OPD timing is 9 AM to 6 PM",
+      "priority": "1"
+    },
+    {
+      "keyword": "doctor|available",
+      "answer": "Doctors are available 24/7",
+      "priority": "5"
+    },
+    {
+      "keyword": "fee|charges",
+      "answer": "Consultation fee is 501",
+      "priority": "4"
+    },
+    {
+      "keyword": "pharmacy|medicine",
+      "answer": "Pharmacy is near entrance",
+      "priority": "3"
+    },
+    {
+      "keyword": "ambulance",
+      "answer": "Ambulance available 24/7",
+      "priority": "3"
+    },
+    {
+      "keyword": "billing",
+      "answer": "Billing counter first floor",
+      "priority": "2"
+    },
+    {
+      "keyword": "lab|test",
+      "answer": "Lab is second floor",
+      "priority": "2"
+    },
+    {
+      "keyword": "icu",
+      "answer": "ICU is third floor",
+      "priority": "4"
+    },
+    {
+      "keyword": "ambulance avaliability",
+      "answer": "Ambulance available 24/7",
+      "priority": "2"
+    },
+    {
+      "keyword": "emergency|urgent|help",
+      "answer": "Emergency ward is near to reception",
+      "priority": "2"
+    },
+    {
+      "keyword": "emergency location",
+      "answer": "Emergency ward is near to reception",
+      "priority": "5"
+    },
+    {
+      "keyword": "heart doctor timing",
+      "answer": "he/she will treats after 11am",
+      "priority": "5"
+    },
+    {
+      "keyword": "cardiologist",
+      "answer": "check the name in description list near reception",
+      "priority": "4"
+    },
+    {
+      "keyword": "skin doctor",
+      "answer": "treatment available 09 am to 01pm",
+      "priority": "5"
+    },
+    {
+      "keyword": "eye doctor",
+      "answer": "treatment available 09 am to 01pm",
+      "priority": "3"
+    },
+    {
+      "keyword": "lab timing",
+      "answer": "Available 24/7",
+      "priority": "3"
+    },
+    {
+      "keyword": "ambulance contact",
+      "answer": "ambulace contact no. 9870452367",
+      "priority": "3"
+    },
+    {
+      "keyword": "pharmacy|medicine timing",
+      "answer": "24/8 available",
+      "priority": "3"
+    },
+    {
+      "keyword": "icu charge per day",
+      "answer": "per day charge for icu is 1001",
+      "priority": "3"
+    },
+    {
+      "keyword": "bone doctor",
+      "answer": "Available 24/7",
+      "priority": "2"
+    },
+    {
+      "keyword": "orthopedist timing",
+      "answer": "Available 24/7",
+      "priority": "2"
+    },
+    {
+      "keyword": "hello",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hello",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "3"
+    },
+    {
+      "keyword": "hello",
+      "answer": "Namaste! How may I help you?",
+      "priority": "3"
+    },
+    {
+      "keyword": "hi",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "hi",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "1"
+    },
+    {
+      "keyword": "hi",
+      "answer": "Namaste! How may I help you?",
+      "priority": "1"
+    },
+    {
+      "keyword": "namaste",
+      "answer": "Hello! How can I assist you today?",
+      "priority": "1"
+    },
+    {
+      "keyword": "namaste",
+      "answer": "Hi! Welcome to our hospital.",
+      "priority": "2"
+    },
+    {
+      "keyword": "icu charge per day",
+      "answer": "per day charge for icu is 1001",
+      "priority": "5"
+    },
+    {
+      "keyword": "icu per day charge",
+      "answer": "per day charge for icu is 1000",
+      "priority": "5"
+    }
+  ]
+}
