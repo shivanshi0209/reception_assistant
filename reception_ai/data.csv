@@ -1,117 +1,210 @@
-keyword,answer,priority
-hello,Hello! How can I assist you today?,1
-hello,Hi! Welcome to our hospital.,2
-hello,Namaste! How may I help you?,1
-hi,Hello! How can I assist you today?,1
-hi,Hi! Welcome to our hospital.,1
-hi,Namaste! How may I help you?,1
-namaste,Hello! How can I assist you today?,1
-namaste,Hi! Welcome to our hospital.,1
-namaste,Namaste! How may I help you?,1
-good morning,Hello! How can I assist you today?,1
-good morning,Hi! Welcome to our hospital.,1
-good morning,Namaste! How may I help you?,1
-good evening,Hello! How can I assist you today?,1
-good evening,Hi! Welcome to our hospital.,5
-good evening,Namaste! How may I help you?,1
-hey,Hello! How can I assist you today?,2
-hey,Hi! Welcome to our hospital.,1
-hey,Namaste! How may I help you?,1
-thank you,You're welcome! Take care.,1
-thank you,Have a nice day!,1
-thank you,Stay healthy!,1
-thanks,You're welcome! Take care.,1
-thanks,Have a nice day!,1
-thanks,Stay healthy!,1
-bye,You're welcome! Take care.,1
-bye,Have a nice day!,1
-bye,Stay healthy!,1
-goodbye,You're welcome! Take care.,1
-goodbye,Have a nice day!,1
-goodbye,Stay healthy!,1
-emergency|urgent|help,Emergency ward is available 24/7,5
-appointment|doctor|book,Book appointment at reception,3
-opd|timing,OPD timing is 9 AM to 5 PM,3
-doctor|available,Doctors are available 24/7,3
-fee|charges,Consultation fee is 500,2
-pharmacy|medicine,Pharmacy is near entrance,2
-ambulance,Ambulance available 24/7,5
-billing,Billing counter first floor,2
-lab|test,Lab is second floor,2
-icu,ICU is third floor,4
-ambulance avaliability,Ambulance available 24/7,5
-emergency|urgent|help,Emergency ward is near to reception,4
-emergency |location,Emergency ward is near to reception,5
-heart doctor timing,he/she will treats after 10am,3
-cardiologist | name,check the name in description list near reception,3
-skin doctor,treatment available 09 am to 05pm,3
-eye doctor,treatment available 09 am to 03pm,3
-lab timing,Available 24/7,3
-ambulance contact,ambulace contact no. 9870452366,2
-pharmacy|medicine timing,24/7 available,2
-icu charge per day,per day charge for icu is 1000,1
-bone doctor,Available 24/7,3
-orthopedist timing,Available 24/7,3
-hello,Hello! How can I assist you today?,1
-hello,Hi! Welcome to our hospital.,1
-hello,Namaste! How may I help you?,1
-hi,Hello! How can I assist you today?,1
-hi,Hi! Welcome to our hospital.,2
-hi,Namaste! How may I help you?,3
-namaste,Hello! How can I assist you today?,1
-namaste,Hi! Welcome to our hospital.,1
-namaste,Namaste! How may I help you?,1
-good morning,Hello! How can I assist you today?,1
-good morning,Hi! Welcome to our hospital.,1
-good morning,Namaste! How may I help you?,1
-good evening,Hello! How can I assist you today?,1
-good evening,Hi! Welcome to our hospital.,1
-good evening,Namaste! How may I help you?,3
-hey,Hello! How can I assist you today?,1
-hey,Hi! Welcome to our hospital.,5
-hey,Namaste! How may I help you?,1
-thank you,You're welcome! Take care.,2
-thank you,Have a nice day!,1
-thank you,Stay healthy!,1
-thanks,You're welcome! Take care.,1
-thanks,Have a nice day!,1
-thanks,Stay healthy!,1
-bye,You're welcome! Take care.,1
-bye,Have a nice day!,1
-bye,Stay healthy!,1
-goodbye,You're welcome! Take care.,1
-goodbye,Have a nice day!,1
-goodbye,Stay healthy!,1
-emergency|urgent|help,Emergency ward is available 24/7,1
-appointment|doctor|book,Book appointment at reception mob no: 7983035023  available 24*7,3
-opd|timing,OPD timing is 9 AM to 6 PM,1
-doctor|available,Doctors are available 24/7,5
-fee|charges,Consultation fee is 501,4
-pharmacy|medicine,Pharmacy is near entrance,3
-ambulance,Ambulance available 24/7,3
-billing,Billing counter first floor,2
-lab|test,Lab is second floor,2
-icu,ICU is third floor,4
-ambulance avaliability,Ambulance available 24/7,2
-emergency|urgent|help,Emergency ward is near to reception,2
-emergency location,Emergency ward is near to reception,5
-heart doctor timing,he/she will treats after 11am,5
-cardiologist,check the name in description list near reception,4
-skin doctor,treatment available 09 am to 01pm,5
-eye doctor,treatment available 09 am to 01pm,3
-lab timing,Available 24/7,3
-ambulance contact,ambulace contact no. 9870452367,3
-pharmacy|medicine timing,24/8 available,3
-icu charge per day,per day charge for icu is 1001,3
-bone doctor,Available 24/7,2
-orthopedist timing,Available 24/7,2
-hello,Hello! How can I assist you today?,1
-hello,Hi! Welcome to our hospital.,3
-hello,Namaste! How may I help you?,3
-hi,Hello! How can I assist you today?,1
-hi,Hi! Welcome to our hospital.,1
-hi,Namaste! How may I help you?,1
-namaste,Hello! How can I assist you today?,1
-namaste,Hi! Welcome to our hospital.,2
-icu charge per day,per day charge for icu is 1001,5
-icu per day charge,per day charge for icu is 1000,5
+﻿question,keyword,answer,priority
+Do you have a skin doctor?,skin doctor|dermatologist,Yes we have dermatology department,2
+How can I book an appointment?,book appointment|appointment booking,Please visit reception to book an appointment,2
+What are your hospital timings?,timing|opening hours,We are open from 9 AM to 6 PM,1
+Where is the hospital located?,location|address,We are located in Ghaziabad,1
+Do you provide emergency services?,emergency,Yes we provide 24/7 emergency services,2
+Is there a cardiologist available?,heart doctor|cardiologist,Yes cardiology services are available,2
+Do you have a pediatrician?,child doctor|pediatrician,Yes we have pediatric specialists,2
+How can I contact reception?,contact|phone number,You can contact us at the reception desk,1
+Do you offer lab tests?,lab test|diagnostic,Yes we provide diagnostic lab services,2
+Is ambulance service available?,ambulance,Yes ambulance service is available 24/7,2
+Do you have a neurologist?,brain doctor|neurologist,Yes neurology department is available,2
+Can I get a general checkup?,general checkup,Yes general checkups are available,1
+Do you provide vaccination?,vaccination,Yes vaccination services are available,1
+What are consultation charges?,fees|charges,Consultation charges depend on the doctor,1
+Do you have an eye specialist?,eye doctor|ophthalmologist,Yes eye specialists are available,2
+Is there a dentist available?,dentist,Yes dental services are available,2
+Can I book appointment online?,online booking,Currently booking is available at reception,1
+Do you have pharmacy services?,pharmacy|medicine,Yes pharmacy is available inside hospital,2
+Is parking available?,parking,Yes parking facility is available,1
+Do you provide surgery services?,surgery,Yes surgical services are available,2
+Can I buy medicine here?,buy medicine here,Yes pharmacy is available inside hospital,2
+Hello,hello|hi|hey,Hello 👋 How can I assist you?,1
+Hi there,hi|hello,Hello 👋 How can I help you today?,1
+Good morning,good morning,Goo d morning ☀️ How may I help you?,1
+Good evening,good evening,Good evening 🌙 How can I assist you?,1
+Namaste,namaste|hello,Namaste 🙏 How can I help you?,1
+Hey,hey|hello,Hey 👋 What can I do for you?,1
+Is skin doctor available?,skin doctor|dermatologist,Yes dermatology department is available,2
+Do you have a skin specialist?,skin specialist|dermatologist,Yes we have skin specialists,2
+I need a skin doctor,skin doctor|dermatologist,You can consult our dermatology department,2
+Where can I find a dermatologist?,dermatologist,Please visit dermatology OPD,2
+How can I book an appointment?,book appointment|appointment booking,You can book appointment at reception,2
+I want to book appointment,appointment booking,Please visit reception for booking,2
+Can I book appointment online?,online booking,Currently booking is available at reception,1
+Is doctor available now?,doctor availability,Please check at reception for doctor availability,1
+Which doctors are available today?,doctor list,Please contact reception for today’s schedule,1
+Do you have cardiologist?,cardiologist|heart doctor,Yes cardiology department is available,2
+I need heart doctor,heart doctor|cardiologist,Please visit cardiology department,2
+Is neurologist available?,neurologist|brain doctor,Yes neurology services are available,2
+I need child doctor,pediatrician|child doctor,Yes pediatricians are available,2
+Is pediatrician available?,pediatrician,Yes child specialists are available,2
+Do you have dentist?,dentist,Yes dental services are available,2
+I need eye specialist,eye doctor|ophthalmologist,Yes eye specialists are available,2
+Is eye doctor available?,eye doctor,Yes ophthalmology department is available,2
+Where is hospital located?,location|address,We are located in Ghaziabad,1
+What is hospital address?,address,Our hospital is located in Ghaziabad,1
+What are your timings?,timing|opening hours,We are open from 9 AM to 6 PM,1
+When does hospital open?,opening time,We open at 9 AM,1
+When does hospital close?,closing time,We close at 6 PM,1
+Do you provide emergency services?,emergency,Yes we provide 24/7 emergency services,2
+Is ambulance available?,ambulance,Yes ambulance service is available 24/7,2
+How can I contact hospital?,contact|phone,You can contact reception desk,1
+Do you have lab tests?,lab test|diagnostic,Yes lab tests are available,2
+Where is lab?,lab location,Lab is available inside hospital,1
+Do you provide blood test?,blood test,Yes blood tests are available,2
+Is pharmacy available?,pharmacy|medicine,Yes pharmacy is available inside hospital,2
+Can I buy medicine here?,medicine|pharmacy,Yes medicines are available at pharmacy,2
+Do you have surgery services?,surgery,Yes surgical services are available,2
+Can I get general checkup?,general checkup,Yes general checkups are available,1
+Do you provide vaccination?,vaccination,Yes vaccination services are available,1
+What are consultation fees?,fees|charges,Consultation charges depend on doctor,1
+Do you accept insurance?,insurance,Yes we accept insurance,2
+Is parking available?,parking,Yes parking is available,1
+Where is parking?,parking location,Parking is available near entrance,1
+Thank you,thank you|thanks,You’re welcome 😊,1
+Thanks a lot,thanks,Happy to help 😊,1
+Okay thanks,thanks,Glad I could help,1
+Bye,bye|goodbye,Goodbye 👋 Have a nice day,1
+See you,bye,Take care 👋,1
+That’s all,closing,Okay 👍 Let me know if you need anything else,1
+No more questions,closing,Alright 😊 Have a great day,1
+Help me,help,Sure 😊 How can I assist you?,1
+I need help,help,Sure 😊 Please tell me your query,1
+Can you guide me?,help,Yes 😊 What do you need help with?,1
+Where is reception?,reception,Reception is at the entrance,1
+Can I talk to reception?,reception,Please visit reception desk,1
+Is OPD open?,opd,Yes OPD is open,1
+Where is OPD?,opd location,OPD is on ground floor,1
+Do you have ICU?,icu,Yes ICU is available,2
+Where is ICU?,icu location,ICU is on first floor,1
+Do you have MRI?,mri,Yes MRI services are available,2
+Do you have CT scan?,ct scan,Yes CT scan is available,2
+Where is CT scan?,ct scan location,CT scan is in diagnostic block,1
+Can I get report online?,report,Please check with reception,1
+When will report come?,report time,Reports are usually ready in few hours,1
+How to collect report?,report collection,Collect report from lab counter,1
+Do you have female doctor?,female doctor,Yes female doctors are available,2
+Can I choose doctor?,doctor choice,Yes you can choose doctor,1
+Is senior doctor available?,senior doctor,Please check availability at reception,1
+Do you have private rooms?,room,Yes private rooms are available,2
+Room charges?,room charges,Charges depend on room type,1
+Can I admit patient?,admission,Yes admission facility is available,2
+Admission process?,admission,Please visit reception for admission,2
+Discharge process?,discharge,Please consult billing desk,1
+Billing counter where?,billing,Billing counter is near reception,1
+Payment methods?,payment,We accept cash and card,1
+UPI accepted?,upi,Yes UPI payments are accepted,1
+Card payment available?,card payment,Yes card payment is available,1
+Do you provide home visit?,home visit,Please check with reception,1
+Can doctor visit home?,home visit,Please inquire at reception,1
+Is there waiting time?,waiting time,Depends on doctor availability,1
+How many patients ahead?,waiting,Please check at reception,1
+Do you have appointment slots?,appointment slots,Yes slots are available,2
+How early should I come?,timing,Please arrive 10 minutes early,1
+Can I cancel appointment?,cancel appointment,Please contact reception,1
+Reschedule appointment?,reschedule,Please contact reception,1
+Doctor on leave?,doctor leave,Please check at reception,1
+Which department for skin?,dermatology,Skin department is dermatology,2
+Which department for heart?,cardiology,Heart department is cardiology,2
+Which department for brain?,neurology,Brain department is neurology,2
+Which department for child?,pediatrician,Child care is pediatrics,2
+Which department for teeth?,dentist,Dental department handles teeth issues,2
+I have skin problem,skin problem|dermatologist,Please consult dermatology department,2
+My child is sick,child sick|pediatrician,Please visit pediatric department,2
+I have chest pain,heart problem|cardiologist,Please consult cardiologist immediately,2
+I feel headache,headache|neurologist,Please consult neurology department,2
+I have tooth pain,tooth pain|dentist,Please visit dental department,2
+My eyes are hurting,eye problem|ophthalmologist,Please consult eye specialist,2
+Do you have orthopaedic doctor?,bone doctor|orthopaedic,Yes orthopaedic services are available,2
+I have bone fracture,bone fracture|orthopaedic,Please visit orthopaedic department,2
+Is physiotherapy available?,physiotherapy,Yes physiotherapy services are available,2
+Do you have ENT specialist?,ent|ear nose throat,Yes ENT specialists are available,2
+I have ear pain,ear pain|ent,Please visit ENT department,2
+I have throat infection,throat infection|ent,Please consult ENT specialist,2
+Do you treat fever?,fever,Yes general physicians are available,2
+I have cold and cough,cold|cough,Please consult general physician,2
+Do you have general physician?,general doctor,Yes general doctors are available,2
+Where can I get injection?,injection,Please visit nursing station,1
+Do you provide dressing?,dressing,Yes dressing services are available,1
+I need first aid,first aid,Please visit emergency section,2
+Is emergency open now?,emergency open,Yes emergency is open 24/7,2
+I need urgent help,urgent,Please go to emergency immediately,2
+Do you have blood bank?,blood bank,Yes blood bank is available,2
+Can I donate blood?,blood donation,Yes blood donation is available,2
+Blood group testing?,blood test,Blood tests are available in lab,2
+Do you provide X-ray?,xray,Yes X-ray services are available,2
+Where is X-ray room?,xray location,X-ray is in diagnostic area,1
+Do you have ultrasound?,ultrasound,Yes ultrasound is available,2
+Sonography available?,sonography,Yes sonography services are available,2
+Where is MRI?,mri location,MRI is in diagnostic block,1
+Do you provide ECG?,ecg,Yes ECG services are available,2
+Where is ECG?,ecg location,ECG is in cardiology section,1
+Can I get medical certificate?,medical certificate,Please consult doctor for certificate,1
+Do you provide fitness certificate?,fitness certificate,Yes doctor can provide certificate,1
+Can I meet doctor without appointment?,walk-in,Please check at reception,1
+Is walk-in allowed?,walk-in,Walk-in depends on availability,1
+Can I book appointment by phone?,phone booking,Please contact reception,1
+Do you have online consultation?,online consultation,Please check with reception,1
+Is teleconsultation available?,teleconsultation,Please inquire at reception,1
+Do you have night services?,night service,Yes emergency is available at night,2
+Is hospital open on Sunday?,sunday open,Yes we are open,1
+Is hospital open on holidays?,holiday,Yes emergency is available,2
+What is OPD timing?,opd timing,OPD runs from 9 AM to 6 PM,1
+What is emergency timing?,emergency timing,Emergency is 24/7,2
+How many departments are there?,departments,We have multiple departments,1
+Do you have cancer treatment?,oncology,Yes oncology services are available,2
+Do you have kidney specialist?,nephrologist,Yes nephrology department is available,2
+I have kidney problem,kidney problem|nephrologist,Please consult nephrologist,2
+Do you have liver specialist?,liver doctor,Yes gastro department is available,2
+I have stomach pain,stomach problem|gastro,Please consult gastroenterologist,2
+Do you treat diabetes?,diabetes,Yes diabetes treatment is available,2
+Do you treat BP?,blood pressure,Yes BP treatment is available,2
+Do you have gynecologist?,gynecologist,Yes gynecology department is available,2
+I need pregnancy checkup,pregnancy,Please visit gynecology department,2
+Do you have delivery services?,delivery,Yes maternity services are available,2
+Is NICU available?,nicu,Yes NICU is available,2
+Do you have dialysis?,dialysis,Yes dialysis services are available,2
+How long is waiting time?,waiting time,Depends on patient load,1
+Can I skip queue?,priority,Please follow queue system,1
+Is token system available?,token,Yes token system is available,1
+Where to get token?,token,Token counter is at reception,1
+Do you have wheelchair?,wheelchair,Yes wheelchair is available,1
+Can I get stretcher?,stretcher,Yes stretcher is available,1
+Is lift available?,lift,Yes lift facility is available,1
+Where is washroom?,washroom,Washrooms are available on each floor,1
+Is drinking water available?,water,Yes drinking water is available,1
+Do you have cafeteria?,cafeteria,Yes cafeteria is available,1
+Where is canteen?,canteen,Canteen is on ground floor,1
+Can attendants stay?,attendant,Yes attendants can stay,1
+Visiting hours?,visiting hours,Please check visiting hours at reception,1
+Do you allow visitors?,visitors,Visitors are allowed during visiting hours,1
+Can I meet patient?,meet patient,Please follow visiting hours,1
+Is mask required?,mask,Yes mask is recommended,1
+COVID test available?,covid test,Yes COVID testing is available,2
+Do you have isolation ward?,isolation,Yes isolation ward is available,2
+Can I get vaccine?,vaccine,Yes vaccines are available,1
+Where to get vaccine?,vaccine location,Please visit vaccination center,1
+Is staff cooperative?,staff,Yes our staff is helpful,1
+Who is best doctor?,best doctor,All our doctors are experienced,1
+How to complain?,complaint,Please contact reception,1
+How to give feedback?,feedback,You can give feedback at reception,1
+Do you have AC rooms?,ac room,Yes AC rooms are available,2
+Is WiFi available?,wifi,Yes WiFi is available,1
+Can I charge phone?,charging,Charging points are available,1
+Lost my item,lost item,Please contact reception,1
+Found item?,lost and found,Please contact reception,1
+Security available?,security,Yes security is available,1
+Where is exit?,exit,Exit is near main gate,1
+Where is entry?,entry,Entry is from main gate,1
+Can I get directions?,directions,Please follow hospital signs,1
+Guide me please,guide,Sure 😊 How can I help?,1
+Need assistance,assistance,Our staff will assist you,1
+Thank you so much,thanks,You’re welcome 😊,1
+Thanks for help,thanks,Glad to help 😊,1
+Okay bye,bye,Goodbye 👋,1
+Good night,good night,Good night 🌙,1
+See you later,bye,See you 👋,1
+All done,closing,Glad I could help 😊,1
+That helps,thanks,Happy to assist 😊,1
