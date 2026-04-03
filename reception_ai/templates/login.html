@@ -6,52 +6,86 @@
 <style>
 body {
     margin: 0;
-    font-family: Arial;
-    background: linear-gradient(to right, #141e30, #243b55);
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* 🔥 NEW BACKGROUND IMAGE */
+    background: url('https://t4.ftcdn.net/jpg/05/73/11/63/360_F_573116340_bwi5gHe7nf6eFOTvtS2VyqHcwsDSoOll.jpg') no-repeat center center/cover;
+
+    overflow: hidden;
+}
+
+/* 🔥 Strong Overlay for clear visibility */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+/* 🔥 Glass Card */
+.login-box {
+    backdrop-filter: blur(18px);
+    background: rgba(0,0,0,0.35); /* darker for better contrast */
+    border-radius: 20px;
+    padding: 40px;
+    width: 320px;
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 0 0 50px rgba(0,0,0,0.7);
+    transform: perspective(1000px) rotateX(5deg);
+    transition: 0.3s;
+
+    position: relative;
+    z-index: 1;
+}
+
+.login-box:hover {
+    transform: perspective(1000px) rotateX(0deg) scale(1.03);
+}
+
+/* 🔥 Highlighted Heading */
+h2 {
+    margin-bottom: 20px;
+    color: #00c6ff;
+    text-shadow: 0 0 10px rgba(0,198,255,0.8);
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255,255,255,0.15);
     color: white;
 }
 
-.header {
-    background: black;
-    padding: 15px;
-    text-align: center;
-    font-size: 20px;
-    color: #00c6ff;
-}
-
-.container {
-    width: 350px;
-    margin: 100px auto;
-    background: rgba(255,255,255,0.1);
-    padding: 25px;
-    border-radius: 10px;
-    text-align: center;
-}
-
-input {
-    width: 90%;
-    padding: 10px;
-    margin: 10px;
-    border-radius: 5px;
-    border: none;
-}
-
+/* Button */
 button {
-    padding: 10px 20px;
-    background: #00c6ff;
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
     border: none;
-    border-radius: 5px;
+    color: white;
+    border-radius: 10px;
     cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
 }
 
-.footer {
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    background: black;
-    text-align: center;
-    padding: 10px;
-    color: #aaa;
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00c6ff;
 }
 </style>
 
@@ -59,23 +93,14 @@ button {
 
 <body>
 
-<div class="header">
-🤖 AI Reception Assistant - Admin Login
-</div>
+<div class="login-box">
+    <h2>🔐 Admin Login</h2>
 
-<div class="container">
-<h2>Login</h2>
-
-<form method="POST">
-<input name="username" placeholder="Username" required>
-<input name="password" type="password" placeholder="Password" required>
-<button type="submit">Login</button>
-</form>
-
-</div>
-
-<div class="footer">
-© 2026 Smart AI System
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Login 🚀</button>
+    </form>
 </div>
 
 </body>

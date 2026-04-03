@@ -1,584 +1,1258 @@
 {
   "data": [
     {
-      "keyword": "hello",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
+      "question": "skin doctor|dermatologist",
+      "keyword": "skin doctor|dermatologist",
+      "answer": "Yes we have dermatology department",
+      "priority": 2
     },
     {
-      "keyword": "hello",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "2"
+      "question": "book appointment|appointment booking",
+      "keyword": "book appointment|appointment booking",
+      "answer": "Please visit reception to book an appointment",
+      "priority": 2
     },
     {
-      "keyword": "hello",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
+      "question": "timing|opening hours",
+      "keyword": "timing|opening hours",
+      "answer": "We are open from 9 AM to 6 PM",
+      "priority": 1
     },
     {
-      "keyword": "hi",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
+      "question": "location|address",
+      "keyword": "location|address",
+      "answer": "We are located in Ghaziabad",
+      "priority": 1
     },
     {
-      "keyword": "hi",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "1"
+      "question": "emergency",
+      "keyword": "emergency",
+      "answer": "Yes we provide 24/7 emergency services",
+      "priority": 2
     },
     {
-      "keyword": "hi",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
+      "question": "heart doctor|cardiologist",
+      "keyword": "heart doctor|cardiologist",
+      "answer": "Yes cardiology services are available",
+      "priority": 2
     },
     {
-      "keyword": "namaste",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
+      "question": "child doctor|pediatrician",
+      "keyword": "child doctor|pediatrician",
+      "answer": "Yes we have pediatric specialists",
+      "priority": 2
     },
     {
-      "keyword": "namaste",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "1"
+      "question": "contact|phone number",
+      "keyword": "contact|phone number",
+      "answer": "You can contact us at the reception desk",
+      "priority": 1
     },
     {
-      "keyword": "namaste",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
+      "question": "lab test|diagnostic",
+      "keyword": "lab test|diagnostic",
+      "answer": "Yes we provide diagnostic lab services",
+      "priority": 2
     },
     {
-      "keyword": "good morning",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
-    },
-    {
-      "keyword": "good morning",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "1"
-    },
-    {
-      "keyword": "good morning",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
-    },
-    {
-      "keyword": "good evening",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
-    },
-    {
-      "keyword": "good evening",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "5"
-    },
-    {
-      "keyword": "good evening",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
-    },
-    {
-      "keyword": "hey",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "2"
-    },
-    {
-      "keyword": "hey",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "1"
-    },
-    {
-      "keyword": "hey",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
-    },
-    {
-      "keyword": "thank you",
-      "answer": "You're welcome! Take care.",
-      "priority": "1"
-    },
-    {
-      "keyword": "thank you",
-      "answer": "Have a nice day!",
-      "priority": "1"
-    },
-    {
-      "keyword": "thank you",
-      "answer": "Stay healthy!",
-      "priority": "1"
-    },
-    {
-      "keyword": "thanks",
-      "answer": "You're welcome! Take care.",
-      "priority": "1"
-    },
-    {
-      "keyword": "thanks",
-      "answer": "Have a nice day!",
-      "priority": "1"
-    },
-    {
-      "keyword": "thanks",
-      "answer": "Stay healthy!",
-      "priority": "1"
-    },
-    {
-      "keyword": "bye",
-      "answer": "You're welcome! Take care.",
-      "priority": "1"
-    },
-    {
-      "keyword": "bye",
-      "answer": "Have a nice day!",
-      "priority": "1"
-    },
-    {
-      "keyword": "bye",
-      "answer": "Stay healthy!",
-      "priority": "1"
-    },
-    {
-      "keyword": "goodbye",
-      "answer": "You're welcome! Take care.",
-      "priority": "1"
-    },
-    {
-      "keyword": "goodbye",
-      "answer": "Have a nice day!",
-      "priority": "1"
-    },
-    {
-      "keyword": "goodbye",
-      "answer": "Stay healthy!",
-      "priority": "1"
-    },
-    {
-      "keyword": "emergency|urgent|help",
-      "answer": "Emergency ward is available 24/7",
-      "priority": "5"
-    },
-    {
-      "keyword": "appointment|doctor|book",
-      "answer": "Book appointment at reception",
-      "priority": "3"
-    },
-    {
-      "keyword": "opd|timing",
-      "answer": "OPD timing is 9 AM to 5 PM",
-      "priority": "3"
-    },
-    {
-      "keyword": "doctor|available",
-      "answer": "Doctors are available 24/7",
-      "priority": "3"
-    },
-    {
-      "keyword": "fee|charges",
-      "answer": "Consultation fee is 500",
-      "priority": "2"
-    },
-    {
-      "keyword": "pharmacy|medicine",
-      "answer": "Pharmacy is near entrance",
-      "priority": "2"
-    },
-    {
+      "question": "ambulance",
       "keyword": "ambulance",
-      "answer": "Ambulance available 24/7",
-      "priority": "5"
+      "answer": "Yes ambulance service is available 24/7",
+      "priority": 2
     },
     {
-      "keyword": "billing",
-      "answer": "Billing counter first floor",
-      "priority": "2"
+      "question": "brain doctor|neurologist",
+      "keyword": "brain doctor|neurologist",
+      "answer": "Yes neurology department is available",
+      "priority": 2
     },
     {
-      "keyword": "lab|test",
-      "answer": "Lab is second floor",
-      "priority": "2"
+      "question": "general checkup",
+      "keyword": "general checkup",
+      "answer": "Yes general checkups are available",
+      "priority": 1
     },
     {
-      "keyword": "icu",
-      "answer": "ICU is third floor",
-      "priority": "4"
+      "question": "vaccination",
+      "keyword": "vaccination",
+      "answer": "Yes vaccination services are available",
+      "priority": 1
     },
     {
-      "keyword": "ambulance avaliability",
-      "answer": "Ambulance available 24/7",
-      "priority": "5"
+      "question": "fees|charges",
+      "keyword": "fees|charges",
+      "answer": "Consultation charges depend on the doctor",
+      "priority": 1
     },
     {
-      "keyword": "emergency|urgent|help",
-      "answer": "Emergency ward is near to reception",
-      "priority": "4"
+      "question": "eye doctor|ophthalmologist",
+      "keyword": "eye doctor|ophthalmologist",
+      "answer": "Yes eye specialists are available",
+      "priority": 2
     },
     {
-      "keyword": "emergency |location",
-      "answer": "Emergency ward is near to reception",
-      "priority": "5"
+      "question": "dentist",
+      "keyword": "dentist",
+      "answer": "Yes dental services are available",
+      "priority": 2
     },
     {
-      "keyword": "heart doctor timing",
-      "answer": "he/she will treats after 10am",
-      "priority": "3"
+      "question": "online booking",
+      "keyword": "online booking",
+      "answer": "Currently booking is available at reception",
+      "priority": 1
     },
     {
-      "keyword": "cardiologist | name",
-      "answer": "check the name in description list near reception",
-      "priority": "3"
-    },
-    {
-      "keyword": "skin doctor",
-      "answer": "treatment available 09 am to 05pm",
-      "priority": "3"
-    },
-    {
-      "keyword": "eye doctor",
-      "answer": "treatment available 09 am to 03pm",
-      "priority": "3"
-    },
-    {
-      "keyword": "lab timing",
-      "answer": "Available 24/7",
-      "priority": "3"
-    },
-    {
-      "keyword": "ambulance contact",
-      "answer": "ambulace contact no. 9870452366",
-      "priority": "2"
-    },
-    {
-      "keyword": "pharmacy|medicine timing",
-      "answer": "24/7 available",
-      "priority": "2"
-    },
-    {
-      "keyword": "icu charge per day",
-      "answer": "per day charge for icu is 1000",
-      "priority": "1"
-    },
-    {
-      "keyword": "bone doctor",
-      "answer": "Available 24/7",
-      "priority": "3"
-    },
-    {
-      "keyword": "orthopedist timing",
-      "answer": "Available 24/7",
-      "priority": "3"
-    },
-    {
-      "keyword": "hello",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
-    },
-    {
-      "keyword": "hello",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "1"
-    },
-    {
-      "keyword": "hello",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
-    },
-    {
-      "keyword": "hi",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
-    },
-    {
-      "keyword": "hi",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "2"
-    },
-    {
-      "keyword": "hi",
-      "answer": "Namaste! How may I help you?",
-      "priority": "3"
-    },
-    {
-      "keyword": "namaste",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
-    },
-    {
-      "keyword": "namaste",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "1"
-    },
-    {
-      "keyword": "namaste",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
-    },
-    {
-      "keyword": "good morning",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
-    },
-    {
-      "keyword": "good morning",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "1"
-    },
-    {
-      "keyword": "good morning",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
-    },
-    {
-      "keyword": "good evening",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
-    },
-    {
-      "keyword": "good evening",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "1"
-    },
-    {
-      "keyword": "good evening",
-      "answer": "Namaste! How may I help you?",
-      "priority": "3"
-    },
-    {
-      "keyword": "hey",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
-    },
-    {
-      "keyword": "hey",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "5"
-    },
-    {
-      "keyword": "hey",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
-    },
-    {
-      "keyword": "thank you",
-      "answer": "You're welcome! Take care.",
-      "priority": "2"
-    },
-    {
-      "keyword": "thank you",
-      "answer": "Have a nice day!",
-      "priority": "1"
-    },
-    {
-      "keyword": "thank you",
-      "answer": "Stay healthy!",
-      "priority": "1"
-    },
-    {
-      "keyword": "thanks",
-      "answer": "You're welcome! Take care.",
-      "priority": "1"
-    },
-    {
-      "keyword": "thanks",
-      "answer": "Have a nice day!",
-      "priority": "1"
-    },
-    {
-      "keyword": "thanks",
-      "answer": "Stay healthy!",
-      "priority": "1"
-    },
-    {
-      "keyword": "bye",
-      "answer": "You're welcome! Take care.",
-      "priority": "1"
-    },
-    {
-      "keyword": "bye",
-      "answer": "Have a nice day!",
-      "priority": "1"
-    },
-    {
-      "keyword": "bye",
-      "answer": "Stay healthy!",
-      "priority": "1"
-    },
-    {
-      "keyword": "goodbye",
-      "answer": "You're welcome! Take care.",
-      "priority": "1"
-    },
-    {
-      "keyword": "goodbye",
-      "answer": "Have a nice day!",
-      "priority": "1"
-    },
-    {
-      "keyword": "goodbye",
-      "answer": "Stay healthy!",
-      "priority": "1"
-    },
-    {
-      "keyword": "emergency|urgent|help",
-      "answer": "Emergency ward is available 24/7",
-      "priority": "1"
-    },
-    {
-      "keyword": "appointment|doctor|book",
-      "answer": "Book appointment at reception mob no: 7983035023  available 24*7",
-      "priority": "3"
-    },
-    {
-      "keyword": "opd|timing",
-      "answer": "OPD timing is 9 AM to 6 PM",
-      "priority": "1"
-    },
-    {
-      "keyword": "doctor|available",
-      "answer": "Doctors are available 24/7",
-      "priority": "5"
-    },
-    {
-      "keyword": "fee|charges",
-      "answer": "Consultation fee is 501",
-      "priority": "4"
-    },
-    {
+      "question": "pharmacy|medicine",
       "keyword": "pharmacy|medicine",
-      "answer": "Pharmacy is near entrance",
-      "priority": "3"
+      "answer": "Yes pharmacy is available inside hospital",
+      "priority": 2
     },
     {
-      "keyword": "ambulance",
-      "answer": "Ambulance available 24/7",
-      "priority": "3"
+      "question": "parking",
+      "keyword": "parking",
+      "answer": "Yes parking facility is available",
+      "priority": 1
     },
     {
-      "keyword": "billing",
-      "answer": "Billing counter first floor",
-      "priority": "2"
+      "question": "surgery",
+      "keyword": "surgery",
+      "answer": "Yes surgical services are available",
+      "priority": 2
     },
     {
-      "keyword": "lab|test",
-      "answer": "Lab is second floor",
-      "priority": "2"
+      "question": "buy medicine here",
+      "keyword": "buy medicine here",
+      "answer": "Yes pharmacy is available inside hospital",
+      "priority": 2
     },
     {
-      "keyword": "icu",
-      "answer": "ICU is third floor",
-      "priority": "4"
+      "question": "hello|hi|hey",
+      "keyword": "hello|hi|hey",
+      "answer": "Hello \ud83d\udc4b How can I assist you?",
+      "priority": 1
     },
     {
-      "keyword": "ambulance avaliability",
-      "answer": "Ambulance available 24/7",
-      "priority": "2"
+      "question": "hi|hello",
+      "keyword": "hi|hello",
+      "answer": "Hello \ud83d\udc4b How can I help you today?",
+      "priority": 1
     },
     {
-      "keyword": "emergency|urgent|help",
-      "answer": "Emergency ward is near to reception",
-      "priority": "2"
+      "question": "good morning",
+      "keyword": "good morning",
+      "answer": "Goo d morning \u2600\ufe0f How may I help you?",
+      "priority": 1
     },
     {
-      "keyword": "emergency location",
-      "answer": "Emergency ward is near to reception",
-      "priority": "5"
+      "question": "good evening",
+      "keyword": "good evening",
+      "answer": "Good evening \ud83c\udf19 How can I assist you?",
+      "priority": 1
     },
     {
-      "keyword": "heart doctor timing",
-      "answer": "he/she will treats after 11am",
-      "priority": "5"
+      "question": "namaste|hello",
+      "keyword": "namaste|hello",
+      "answer": "Namaste \ud83d\ude4f How can I help you?",
+      "priority": 1
     },
     {
-      "keyword": "cardiologist",
-      "answer": "check the name in description list near reception",
-      "priority": "4"
+      "question": "hey|hello",
+      "keyword": "hey|hello",
+      "answer": "Hey \ud83d\udc4b What can I do for you?",
+      "priority": 1
     },
     {
-      "keyword": "skin doctor",
-      "answer": "treatment available 09 am to 01pm",
-      "priority": "5"
+      "question": "skin doctor|dermatologist",
+      "keyword": "skin doctor|dermatologist",
+      "answer": "Yes dermatology department is available",
+      "priority": 2
     },
     {
+      "question": "skin specialist|dermatologist",
+      "keyword": "skin specialist|dermatologist",
+      "answer": "Yes we have skin specialists",
+      "priority": 2
+    },
+    {
+      "question": "skin doctor|dermatologist",
+      "keyword": "skin doctor|dermatologist",
+      "answer": "You can consult our dermatology department",
+      "priority": 2
+    },
+    {
+      "question": "dermatologist",
+      "keyword": "dermatologist",
+      "answer": "Please visit dermatology OPD",
+      "priority": 2
+    },
+    {
+      "question": "book appointment|appointment booking",
+      "keyword": "book appointment|appointment booking",
+      "answer": "You can book appointment at reception",
+      "priority": 2
+    },
+    {
+      "question": "appointment booking",
+      "keyword": "appointment booking",
+      "answer": "Please visit reception for booking",
+      "priority": 2
+    },
+    {
+      "question": "online booking",
+      "keyword": "online booking",
+      "answer": "Currently booking is available at reception",
+      "priority": 1
+    },
+    {
+      "question": "doctor availability",
+      "keyword": "doctor availability",
+      "answer": "Please check at reception for doctor availability",
+      "priority": 1
+    },
+    {
+      "question": "doctor list",
+      "keyword": "doctor list",
+      "answer": "Please contact reception for today\u2019s schedule",
+      "priority": 1
+    },
+    {
+      "question": "cardiologist|heart doctor",
+      "keyword": "cardiologist|heart doctor",
+      "answer": "Yes cardiology department is available",
+      "priority": 2
+    },
+    {
+      "question": "heart doctor|cardiologist",
+      "keyword": "heart doctor|cardiologist",
+      "answer": "Please visit cardiology department",
+      "priority": 2
+    },
+    {
+      "question": "neurologist|brain doctor",
+      "keyword": "neurologist|brain doctor",
+      "answer": "Yes neurology services are available",
+      "priority": 2
+    },
+    {
+      "question": "pediatrician|child doctor",
+      "keyword": "pediatrician|child doctor",
+      "answer": "Yes pediatricians are available",
+      "priority": 2
+    },
+    {
+      "question": "pediatrician",
+      "keyword": "pediatrician",
+      "answer": "Yes child specialists are available",
+      "priority": 2
+    },
+    {
+      "question": "dentist",
+      "keyword": "dentist",
+      "answer": "Yes dental services are available",
+      "priority": 2
+    },
+    {
+      "question": "eye doctor|ophthalmologist",
+      "keyword": "eye doctor|ophthalmologist",
+      "answer": "Yes eye specialists are available",
+      "priority": 2
+    },
+    {
+      "question": "eye doctor",
       "keyword": "eye doctor",
-      "answer": "treatment available 09 am to 01pm",
-      "priority": "3"
+      "answer": "Yes ophthalmology department is available",
+      "priority": 2
     },
     {
-      "keyword": "lab timing",
-      "answer": "Available 24/7",
-      "priority": "3"
+      "question": "location|address",
+      "keyword": "location|address",
+      "answer": "We are located in Ghaziabad",
+      "priority": 1
     },
     {
-      "keyword": "ambulance contact",
-      "answer": "ambulace contact no. 9870452367",
-      "priority": "3"
+      "question": "address",
+      "keyword": "address",
+      "answer": "Our hospital is located in Ghaziabad",
+      "priority": 1
     },
     {
-      "keyword": "pharmacy|medicine timing",
-      "answer": "24/8 available",
-      "priority": "3"
+      "question": "timing|opening hours",
+      "keyword": "timing|opening hours",
+      "answer": "We are open from 9 AM to 6 PM",
+      "priority": 1
     },
     {
-      "keyword": "icu charge per day",
-      "answer": "per day charge for icu is 1001",
-      "priority": "3"
+      "question": "opening time",
+      "keyword": "opening time",
+      "answer": "We open at 9 AM",
+      "priority": 1
     },
     {
-      "keyword": "bone doctor",
-      "answer": "Available 24/7",
-      "priority": "2"
+      "question": "closing time",
+      "keyword": "closing time",
+      "answer": "We close at 6 PM",
+      "priority": 1
     },
     {
-      "keyword": "orthopedist timing",
-      "answer": "Available 24/7",
-      "priority": "2"
+      "question": "emergency",
+      "keyword": "emergency",
+      "answer": "Yes we provide 24/7 emergency services",
+      "priority": 2
     },
     {
-      "keyword": "hello",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
+      "question": "ambulance",
+      "keyword": "ambulance",
+      "answer": "Yes ambulance service is available 24/7",
+      "priority": 2
     },
     {
-      "keyword": "hello",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "3"
+      "question": "contact|phone",
+      "keyword": "contact|phone",
+      "answer": "You can contact reception desk",
+      "priority": 1
     },
     {
-      "keyword": "hello",
-      "answer": "Namaste! How may I help you?",
-      "priority": "3"
+      "question": "lab test|diagnostic",
+      "keyword": "lab test|diagnostic",
+      "answer": "Yes lab tests are available",
+      "priority": 2
     },
     {
-      "keyword": "hi",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
+      "question": "lab location",
+      "keyword": "lab location",
+      "answer": "Lab is available inside hospital",
+      "priority": 1
     },
     {
-      "keyword": "hi",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "1"
+      "question": "blood test",
+      "keyword": "blood test",
+      "answer": "Yes blood tests are available",
+      "priority": 2
     },
     {
-      "keyword": "hi",
-      "answer": "Namaste! How may I help you?",
-      "priority": "1"
+      "question": "pharmacy|medicine",
+      "keyword": "pharmacy|medicine",
+      "answer": "Yes pharmacy is available inside hospital",
+      "priority": 2
     },
     {
-      "keyword": "namaste",
-      "answer": "Hello! How can I assist you today?",
-      "priority": "1"
+      "question": "medicine|pharmacy",
+      "keyword": "medicine|pharmacy",
+      "answer": "Yes medicines are available at pharmacy",
+      "priority": 2
     },
     {
-      "keyword": "namaste",
-      "answer": "Hi! Welcome to our hospital.",
-      "priority": "2"
+      "question": "surgery",
+      "keyword": "surgery",
+      "answer": "Yes surgical services are available",
+      "priority": 2
     },
     {
-      "keyword": "icu charge per day",
-      "answer": "per day charge for icu is 1001",
-      "priority": "5"
+      "question": "general checkup",
+      "keyword": "general checkup",
+      "answer": "Yes general checkups are available",
+      "priority": 1
     },
     {
-      "keyword": "icu per day charge",
-      "answer": "per day charge for icu is 1000",
-      "priority": "5"
+      "question": "vaccination",
+      "keyword": "vaccination",
+      "answer": "Yes vaccination services are available",
+      "priority": 1
+    },
+    {
+      "question": "fees|charges",
+      "keyword": "fees|charges",
+      "answer": "Consultation charges depend on doctor",
+      "priority": 1
+    },
+    {
+      "question": "insurance",
+      "keyword": "insurance",
+      "answer": "Yes we accept insurance",
+      "priority": 2
+    },
+    {
+      "question": "parking",
+      "keyword": "parking",
+      "answer": "Yes parking is available",
+      "priority": 1
+    },
+    {
+      "question": "parking location",
+      "keyword": "parking location",
+      "answer": "Parking is available near entrance",
+      "priority": 1
+    },
+    {
+      "question": "thank you|thanks",
+      "keyword": "thank you|thanks",
+      "answer": "You\u2019re welcome \ud83d\ude0a",
+      "priority": 1
+    },
+    {
+      "question": "thanks",
+      "keyword": "thanks",
+      "answer": "Happy to help \ud83d\ude0a",
+      "priority": 1
+    },
+    {
+      "question": "thanks",
+      "keyword": "thanks",
+      "answer": "Glad I could help",
+      "priority": 1
+    },
+    {
+      "question": "bye|goodbye",
+      "keyword": "bye|goodbye",
+      "answer": "Goodbye \ud83d\udc4b Have a nice day",
+      "priority": 1
+    },
+    {
+      "question": "bye",
+      "keyword": "bye",
+      "answer": "Take care \ud83d\udc4b",
+      "priority": 1
+    },
+    {
+      "question": "closing",
+      "keyword": "closing",
+      "answer": "Okay \ud83d\udc4d Let me know if you need anything else",
+      "priority": 1
+    },
+    {
+      "question": "closing",
+      "keyword": "closing",
+      "answer": "Alright \ud83d\ude0a Have a great day",
+      "priority": 1
+    },
+    {
+      "question": "help",
+      "keyword": "help",
+      "answer": "Sure \ud83d\ude0a How can I assist you?",
+      "priority": 1
+    },
+    {
+      "question": "help",
+      "keyword": "help",
+      "answer": "Sure \ud83d\ude0a Please tell me your query",
+      "priority": 1
+    },
+    {
+      "question": "help",
+      "keyword": "help",
+      "answer": "Yes \ud83d\ude0a What do you need help with?",
+      "priority": 1
+    },
+    {
+      "question": "reception",
+      "keyword": "reception",
+      "answer": "Reception is at the entrance",
+      "priority": 1
+    },
+    {
+      "question": "reception",
+      "keyword": "reception",
+      "answer": "Please visit reception desk",
+      "priority": 1
+    },
+    {
+      "question": "opd",
+      "keyword": "opd",
+      "answer": "Yes OPD is open",
+      "priority": 1
+    },
+    {
+      "question": "opd location",
+      "keyword": "opd location",
+      "answer": "OPD is on ground floor",
+      "priority": 1
+    },
+    {
+      "question": "icu",
+      "keyword": "icu",
+      "answer": "Yes ICU is available",
+      "priority": 2
+    },
+    {
+      "question": "icu location",
+      "keyword": "icu location",
+      "answer": "ICU is on first floor",
+      "priority": 1
+    },
+    {
+      "question": "mri",
+      "keyword": "mri",
+      "answer": "Yes MRI services are available",
+      "priority": 2
+    },
+    {
+      "question": "ct scan",
+      "keyword": "ct scan",
+      "answer": "Yes CT scan is available",
+      "priority": 2
+    },
+    {
+      "question": "ct scan location",
+      "keyword": "ct scan location",
+      "answer": "CT scan is in diagnostic block",
+      "priority": 1
+    },
+    {
+      "question": "report",
+      "keyword": "report",
+      "answer": "Please check with reception",
+      "priority": 1
+    },
+    {
+      "question": "report time",
+      "keyword": "report time",
+      "answer": "Reports are usually ready in few hours",
+      "priority": 1
+    },
+    {
+      "question": "report collection",
+      "keyword": "report collection",
+      "answer": "Collect report from lab counter",
+      "priority": 1
+    },
+    {
+      "question": "female doctor",
+      "keyword": "female doctor",
+      "answer": "Yes female doctors are available",
+      "priority": 2
+    },
+    {
+      "question": "doctor choice",
+      "keyword": "doctor choice",
+      "answer": "Yes you can choose doctor",
+      "priority": 1
+    },
+    {
+      "question": "senior doctor",
+      "keyword": "senior doctor",
+      "answer": "Please check availability at reception",
+      "priority": 1
+    },
+    {
+      "question": "room",
+      "keyword": "room",
+      "answer": "Yes private rooms are available",
+      "priority": 2
+    },
+    {
+      "question": "room charges",
+      "keyword": "room charges",
+      "answer": "Charges depend on room type",
+      "priority": 1
+    },
+    {
+      "question": "admission",
+      "keyword": "admission",
+      "answer": "Yes admission facility is available",
+      "priority": 2
+    },
+    {
+      "question": "admission",
+      "keyword": "admission",
+      "answer": "Please visit reception for admission",
+      "priority": 2
+    },
+    {
+      "question": "discharge",
+      "keyword": "discharge",
+      "answer": "Please consult billing desk",
+      "priority": 1
+    },
+    {
+      "question": "billing",
+      "keyword": "billing",
+      "answer": "Billing counter is near reception",
+      "priority": 1
+    },
+    {
+      "question": "payment",
+      "keyword": "payment",
+      "answer": "We accept cash and card",
+      "priority": 1
+    },
+    {
+      "question": "upi",
+      "keyword": "upi",
+      "answer": "Yes UPI payments are accepted",
+      "priority": 1
+    },
+    {
+      "question": "card payment",
+      "keyword": "card payment",
+      "answer": "Yes card payment is available",
+      "priority": 1
+    },
+    {
+      "question": "home visit",
+      "keyword": "home visit",
+      "answer": "Please check with reception",
+      "priority": 1
+    },
+    {
+      "question": "home visit",
+      "keyword": "home visit",
+      "answer": "Please inquire at reception",
+      "priority": 1
+    },
+    {
+      "question": "waiting time",
+      "keyword": "waiting time",
+      "answer": "Depends on doctor availability",
+      "priority": 1
+    },
+    {
+      "question": "waiting",
+      "keyword": "waiting",
+      "answer": "Please check at reception",
+      "priority": 1
+    },
+    {
+      "question": "appointment slots",
+      "keyword": "appointment slots",
+      "answer": "Yes slots are available",
+      "priority": 2
+    },
+    {
+      "question": "timing",
+      "keyword": "timing",
+      "answer": "Please arrive 10 minutes early",
+      "priority": 1
+    },
+    {
+      "question": "cancel appointment",
+      "keyword": "cancel appointment",
+      "answer": "Please contact reception",
+      "priority": 1
+    },
+    {
+      "question": "reschedule",
+      "keyword": "reschedule",
+      "answer": "Please contact reception",
+      "priority": 1
+    },
+    {
+      "question": "doctor leave",
+      "keyword": "doctor leave",
+      "answer": "Please check at reception",
+      "priority": 1
+    },
+    {
+      "question": "dermatology",
+      "keyword": "dermatology",
+      "answer": "Skin department is dermatology",
+      "priority": 2
+    },
+    {
+      "question": "cardiology",
+      "keyword": "cardiology",
+      "answer": "Heart department is cardiology",
+      "priority": 2
+    },
+    {
+      "question": "neurology",
+      "keyword": "neurology",
+      "answer": "Brain department is neurology",
+      "priority": 2
+    },
+    {
+      "question": "pediatrician",
+      "keyword": "pediatrician",
+      "answer": "Child care is pediatrics",
+      "priority": 2
+    },
+    {
+      "question": "dentist",
+      "keyword": "dentist",
+      "answer": "Dental department handles teeth issues",
+      "priority": 2
+    },
+    {
+      "question": "skin problem|dermatologist",
+      "keyword": "skin problem|dermatologist",
+      "answer": "Please consult dermatology department",
+      "priority": 2
+    },
+    {
+      "question": "child sick|pediatrician",
+      "keyword": "child sick|pediatrician",
+      "answer": "Please visit pediatric department",
+      "priority": 2
+    },
+    {
+      "question": "heart problem|cardiologist",
+      "keyword": "heart problem|cardiologist",
+      "answer": "Please consult cardiologist immediately",
+      "priority": 2
+    },
+    {
+      "question": "headache|neurologist",
+      "keyword": "headache|neurologist",
+      "answer": "Please consult neurology department",
+      "priority": 2
+    },
+    {
+      "question": "tooth pain|dentist",
+      "keyword": "tooth pain|dentist",
+      "answer": "Please visit dental department",
+      "priority": 2
+    },
+    {
+      "question": "eye problem|ophthalmologist",
+      "keyword": "eye problem|ophthalmologist",
+      "answer": "Please consult eye specialist",
+      "priority": 2
+    },
+    {
+      "question": "bone doctor|orthopaedic",
+      "keyword": "bone doctor|orthopaedic",
+      "answer": "Yes orthopaedic services are available",
+      "priority": 2
+    },
+    {
+      "question": "bone fracture|orthopaedic",
+      "keyword": "bone fracture|orthopaedic",
+      "answer": "Please visit orthopaedic department",
+      "priority": 2
+    },
+    {
+      "question": "physiotherapy",
+      "keyword": "physiotherapy",
+      "answer": "Yes physiotherapy services are available",
+      "priority": 2
+    },
+    {
+      "question": "ent|ear nose throat",
+      "keyword": "ent|ear nose throat",
+      "answer": "Yes ENT specialists are available",
+      "priority": 2
+    },
+    {
+      "question": "ear pain|ent",
+      "keyword": "ear pain|ent",
+      "answer": "Please visit ENT department",
+      "priority": 2
+    },
+    {
+      "question": "throat infection|ent",
+      "keyword": "throat infection|ent",
+      "answer": "Please consult ENT specialist",
+      "priority": 2
+    },
+    {
+      "question": "fever",
+      "keyword": "fever",
+      "answer": "Yes general physicians are available",
+      "priority": 2
+    },
+    {
+      "question": "cold|cough",
+      "keyword": "cold|cough",
+      "answer": "Please consult general physician",
+      "priority": 2
+    },
+    {
+      "question": "general doctor",
+      "keyword": "general doctor",
+      "answer": "Yes general doctors are available",
+      "priority": 2
+    },
+    {
+      "question": "injection",
+      "keyword": "injection",
+      "answer": "Please visit nursing station",
+      "priority": 1
+    },
+    {
+      "question": "dressing",
+      "keyword": "dressing",
+      "answer": "Yes dressing services are available",
+      "priority": 1
+    },
+    {
+      "question": "first aid",
+      "keyword": "first aid",
+      "answer": "Please visit emergency section",
+      "priority": 2
+    },
+    {
+      "question": "emergency open",
+      "keyword": "emergency open",
+      "answer": "Yes emergency is open 24/7",
+      "priority": 2
+    },
+    {
+      "question": "urgent",
+      "keyword": "urgent",
+      "answer": "Please go to emergency immediately",
+      "priority": 2
+    },
+    {
+      "question": "blood bank",
+      "keyword": "blood bank",
+      "answer": "Yes blood bank is available",
+      "priority": 2
+    },
+    {
+      "question": "blood donation",
+      "keyword": "blood donation",
+      "answer": "Yes blood donation is available",
+      "priority": 2
+    },
+    {
+      "question": "blood test",
+      "keyword": "blood test",
+      "answer": "Blood tests are available in lab",
+      "priority": 2
+    },
+    {
+      "question": "xray",
+      "keyword": "xray",
+      "answer": "Yes X-ray services are available",
+      "priority": 2
+    },
+    {
+      "question": "xray location",
+      "keyword": "xray location",
+      "answer": "X-ray is in diagnostic area",
+      "priority": 1
+    },
+    {
+      "question": "ultrasound",
+      "keyword": "ultrasound",
+      "answer": "Yes ultrasound is available",
+      "priority": 2
+    },
+    {
+      "question": "sonography",
+      "keyword": "sonography",
+      "answer": "Yes sonography services are available",
+      "priority": 2
+    },
+    {
+      "question": "mri location",
+      "keyword": "mri location",
+      "answer": "MRI is in diagnostic block",
+      "priority": 1
+    },
+    {
+      "question": "ecg",
+      "keyword": "ecg",
+      "answer": "Yes ECG services are available",
+      "priority": 2
+    },
+    {
+      "question": "ecg location",
+      "keyword": "ecg location",
+      "answer": "ECG is in cardiology section",
+      "priority": 1
+    },
+    {
+      "question": "medical certificate",
+      "keyword": "medical certificate",
+      "answer": "Please consult doctor for certificate",
+      "priority": 1
+    },
+    {
+      "question": "fitness certificate",
+      "keyword": "fitness certificate",
+      "answer": "Yes doctor can provide certificate",
+      "priority": 1
+    },
+    {
+      "question": "walk-in",
+      "keyword": "walk-in",
+      "answer": "Please check at reception",
+      "priority": 1
+    },
+    {
+      "question": "walk-in",
+      "keyword": "walk-in",
+      "answer": "Walk-in depends on availability",
+      "priority": 1
+    },
+    {
+      "question": "phone booking",
+      "keyword": "phone booking",
+      "answer": "Please contact reception",
+      "priority": 1
+    },
+    {
+      "question": "online consultation",
+      "keyword": "online consultation",
+      "answer": "Please check with reception",
+      "priority": 1
+    },
+    {
+      "question": "teleconsultation",
+      "keyword": "teleconsultation",
+      "answer": "Please inquire at reception",
+      "priority": 1
+    },
+    {
+      "question": "night service",
+      "keyword": "night service",
+      "answer": "Yes emergency is available at night",
+      "priority": 2
+    },
+    {
+      "question": "sunday open",
+      "keyword": "sunday open",
+      "answer": "Yes we are open",
+      "priority": 1
+    },
+    {
+      "question": "holiday",
+      "keyword": "holiday",
+      "answer": "Yes emergency is available",
+      "priority": 2
+    },
+    {
+      "question": "opd timing",
+      "keyword": "opd timing",
+      "answer": "OPD runs from 9 AM to 6 PM",
+      "priority": 1
+    },
+    {
+      "question": "emergency timing",
+      "keyword": "emergency timing",
+      "answer": "Emergency is 24/7",
+      "priority": 2
+    },
+    {
+      "question": "departments",
+      "keyword": "departments",
+      "answer": "We have multiple departments",
+      "priority": 1
+    },
+    {
+      "question": "oncology",
+      "keyword": "oncology",
+      "answer": "Yes oncology services are available",
+      "priority": 2
+    },
+    {
+      "question": "nephrologist",
+      "keyword": "nephrologist",
+      "answer": "Yes nephrology department is available",
+      "priority": 2
+    },
+    {
+      "question": "kidney problem|nephrologist",
+      "keyword": "kidney problem|nephrologist",
+      "answer": "Please consult nephrologist",
+      "priority": 2
+    },
+    {
+      "question": "liver doctor",
+      "keyword": "liver doctor",
+      "answer": "Yes gastro department is available",
+      "priority": 2
+    },
+    {
+      "question": "stomach problem|gastro",
+      "keyword": "stomach problem|gastro",
+      "answer": "Please consult gastroenterologist",
+      "priority": 2
+    },
+    {
+      "question": "diabetes",
+      "keyword": "diabetes",
+      "answer": "Yes diabetes treatment is available",
+      "priority": 2
+    },
+    {
+      "question": "blood pressure",
+      "keyword": "blood pressure",
+      "answer": "Yes BP treatment is available",
+      "priority": 2
+    },
+    {
+      "question": "gynecologist",
+      "keyword": "gynecologist",
+      "answer": "Yes gynecology department is available",
+      "priority": 2
+    },
+    {
+      "question": "pregnancy",
+      "keyword": "pregnancy",
+      "answer": "Please visit gynecology department",
+      "priority": 2
+    },
+    {
+      "question": "delivery",
+      "keyword": "delivery",
+      "answer": "Yes maternity services are available",
+      "priority": 2
+    },
+    {
+      "question": "nicu",
+      "keyword": "nicu",
+      "answer": "Yes NICU is available",
+      "priority": 2
+    },
+    {
+      "question": "dialysis",
+      "keyword": "dialysis",
+      "answer": "Yes dialysis services are available",
+      "priority": 2
+    },
+    {
+      "question": "waiting time",
+      "keyword": "waiting time",
+      "answer": "Depends on patient load",
+      "priority": 1
+    },
+    {
+      "question": "priority",
+      "keyword": "priority",
+      "answer": "Please follow queue system",
+      "priority": 1
+    },
+    {
+      "question": "token",
+      "keyword": "token",
+      "answer": "Yes token system is available",
+      "priority": 1
+    },
+    {
+      "question": "token",
+      "keyword": "token",
+      "answer": "Token counter is at reception",
+      "priority": 1
+    },
+    {
+      "question": "wheelchair",
+      "keyword": "wheelchair",
+      "answer": "Yes wheelchair is available",
+      "priority": 1
+    },
+    {
+      "question": "stretcher",
+      "keyword": "stretcher",
+      "answer": "Yes stretcher is available",
+      "priority": 1
+    },
+    {
+      "question": "lift",
+      "keyword": "lift",
+      "answer": "Yes lift facility is available",
+      "priority": 1
+    },
+    {
+      "question": "washroom",
+      "keyword": "washroom",
+      "answer": "Washrooms are available on each floor",
+      "priority": 1
+    },
+    {
+      "question": "water",
+      "keyword": "water",
+      "answer": "Yes drinking water is available",
+      "priority": 1
+    },
+    {
+      "question": "cafeteria",
+      "keyword": "cafeteria",
+      "answer": "Yes cafeteria is available",
+      "priority": 1
+    },
+    {
+      "question": "canteen",
+      "keyword": "canteen",
+      "answer": "Canteen is on ground floor",
+      "priority": 1
+    },
+    {
+      "question": "attendant",
+      "keyword": "attendant",
+      "answer": "Yes attendants can stay",
+      "priority": 1
+    },
+    {
+      "question": "visiting hours",
+      "keyword": "visiting hours",
+      "answer": "Please check visiting hours at reception",
+      "priority": 1
+    },
+    {
+      "question": "visitors",
+      "keyword": "visitors",
+      "answer": "Visitors are allowed during visiting hours",
+      "priority": 1
+    },
+    {
+      "question": "meet patient",
+      "keyword": "meet patient",
+      "answer": "Please follow visiting hours",
+      "priority": 1
+    },
+    {
+      "question": "mask",
+      "keyword": "mask",
+      "answer": "Yes mask is recommended",
+      "priority": 1
+    },
+    {
+      "question": "covid test",
+      "keyword": "covid test",
+      "answer": "Yes COVID testing is available",
+      "priority": 2
+    },
+    {
+      "question": "isolation",
+      "keyword": "isolation",
+      "answer": "Yes isolation ward is available",
+      "priority": 2
+    },
+    {
+      "question": "vaccine",
+      "keyword": "vaccine",
+      "answer": "Yes vaccines are available",
+      "priority": 1
+    },
+    {
+      "question": "vaccine location",
+      "keyword": "vaccine location",
+      "answer": "Please visit vaccination center",
+      "priority": 1
+    },
+    {
+      "question": "staff",
+      "keyword": "staff",
+      "answer": "Yes our staff is helpful",
+      "priority": 1
+    },
+    {
+      "question": "best doctor",
+      "keyword": "best doctor",
+      "answer": "All our doctors are experienced",
+      "priority": 1
+    },
+    {
+      "question": "complaint",
+      "keyword": "complaint",
+      "answer": "Please contact reception",
+      "priority": 1
+    },
+    {
+      "question": "feedback",
+      "keyword": "feedback",
+      "answer": "You can give feedback at reception",
+      "priority": 1
+    },
+    {
+      "question": "ac room",
+      "keyword": "ac room",
+      "answer": "Yes AC rooms are available",
+      "priority": 2
+    },
+    {
+      "question": "wifi",
+      "keyword": "wifi",
+      "answer": "Yes WiFi is available",
+      "priority": 1
+    },
+    {
+      "question": "charging",
+      "keyword": "charging",
+      "answer": "Charging points are available",
+      "priority": 1
+    },
+    {
+      "question": "lost item",
+      "keyword": "lost item",
+      "answer": "Please contact reception",
+      "priority": 1
+    },
+    {
+      "question": "lost and found",
+      "keyword": "lost and found",
+      "answer": "Please contact reception",
+      "priority": 1
+    },
+    {
+      "question": "security",
+      "keyword": "security",
+      "answer": "Yes security is available",
+      "priority": 1
+    },
+    {
+      "question": "exit",
+      "keyword": "exit",
+      "answer": "Exit is near main gate",
+      "priority": 1
+    },
+    {
+      "question": "entry",
+      "keyword": "entry",
+      "answer": "Entry is from main gate",
+      "priority": 1
+    },
+    {
+      "question": "directions",
+      "keyword": "directions",
+      "answer": "Please follow hospital signs",
+      "priority": 1
+    },
+    {
+      "question": "guide",
+      "keyword": "guide",
+      "answer": "Sure \ud83d\ude0a How can I help?",
+      "priority": 1
+    },
+    {
+      "question": "assistance",
+      "keyword": "assistance",
+      "answer": "Our staff will assist you",
+      "priority": 1
+    },
+    {
+      "question": "thanks",
+      "keyword": "thanks",
+      "answer": "You\u2019re welcome \ud83d\ude0a",
+      "priority": 1
+    },
+    {
+      "question": "thanks",
+      "keyword": "thanks",
+      "answer": "Glad to help \ud83d\ude0a",
+      "priority": 1
+    },
+    {
+      "question": "bye",
+      "keyword": "bye",
+      "answer": "Goodbye \ud83d\udc4b",
+      "priority": 1
+    },
+    {
+      "question": "good night",
+      "keyword": "good night",
+      "answer": "Good night \ud83c\udf19",
+      "priority": 1
+    },
+    {
+      "question": "bye",
+      "keyword": "bye",
+      "answer": "See you \ud83d\udc4b",
+      "priority": 1
+    },
+    {
+      "question": "closing",
+      "keyword": "closing",
+      "answer": "Glad I could help \ud83d\ude0a",
+      "priority": 1
+    },
+    {
+      "question": "thanks",
+      "keyword": "thanks",
+      "answer": "Happy to assist \ud83d\ude0a",
+      "priority": 1
     }
   ]
 }
