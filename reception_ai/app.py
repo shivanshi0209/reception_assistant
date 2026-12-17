@@ -127,7 +127,7 @@ def home():
 @app.route("/login", methods=["GET", "POST"])
 def login():
     if request.method == "POST":
-        if request.form["username"] == "admin" and request.form["password"] == "1234":
+        if request.form["username"] == "admin" and request.form["password"] == "00000":
             return redirect("/upload")
     return render_template("login.html")
 
